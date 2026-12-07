@@ -1,0 +1,76 @@
+body {
+    background-color: rgb(255, 243, 245);
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    font-weight: 800;
+    color: rgb(153, 20, 42);
+}
+h2 {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h3 {
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    font-weight: 800;
+    color: rgb(153, 20, 42);
+}
+
+#item-block {
+    margin: 40px 220px 20px 220px;
+    background-color: rgb(255, 225, 225);
+    border: 1px solid rgb(222, 221, 221);
+    box-shadow: 3px 3px 5px rgb(186, 186, 186);
+    border-radius: 50px 0px 50px 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+}
+
+#item-block > div {
+    flex-basis: 50%;
+}
+
+#col1 {
+    background-color: white;
+    border-radius: 50px 0px 50px 0px;
+}
+
+#col1, #col2 {
+
+    padding: 30px;
+}
+
+p {
+    font-size: 16px;
+}
+
+#colors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+#color-item > div {
+    margin-bottom: -10px;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.darkPinkButton {
+    margin: 2px;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    background-color: rgb(255, 144, 163);
+}
