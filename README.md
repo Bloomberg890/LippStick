@@ -57,8 +57,6 @@ LippStick is a lipstick discovery web application that lets users explore lipsti
    http://localhost:3000
    ```
 
-*Adjust the start command if your server entry file has a different name.*
-
 ## 🌐 API
 
 LippStick uses the Makeup API to retrieve product information.
